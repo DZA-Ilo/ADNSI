@@ -11,7 +11,7 @@ Un logiciel pour apprendre les bases de la cybersécurité
 ## 👥 L'Équipe
 
 - **Planton Gabin** (@DZA-Ilo) : Le boss 😎
-- **Quentin Marion** (@Topitipote) : Responsable [ex: Interface Graphique & Assets]
+- **Quentin Marion** (@Topitipote) : Chef universel [ex: Interface Graphique & Assets]
 - **Khedidji Sana** (@snaaa123) : Responsable [ex: Gestion des données & Documentation]
 - **Nom Prénom** (@pseudo_git) : Responsable [ex: Interface Graphique & Assets]
 
