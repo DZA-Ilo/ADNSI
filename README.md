@@ -13,7 +13,7 @@ Un logiciel pour apprendre les bases de la cybersécurité
 - **Planton Gabin** (@DZA-Ilo) : Le boss 😎
 - **Quentin Marion** (@Topitipote) : Chef universel
 - **Khedidji Sana** (@snaaa123) : Responsable [ex: Gestion des données & Documentation]
-- **Nom Prénom** (@pseudo_git) : Responsable [ex: Interface Graphique & Assets]
+- **Vuckic Irvin** (@2-POTATO-2) : Responsable [ex: Interface Graphique & Assets]
 
 ## 🛠️ Aspects Techniques (Spécificités NSI)
 
