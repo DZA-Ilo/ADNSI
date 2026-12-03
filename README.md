@@ -43,8 +43,10 @@ Expliquez comment tester votre projet :
 ## 📸 Captures d'écran
 
 > _Ajoutez ici une ou deux images de votre projet en action._
-> ![Aperçu du projet](a_rajouter)
+> ![Aperçu du projet](lien_vers_image.png)
 
 ## 📜 Licence
+
+Coucou
 
 Ce projet est sous licence [MIT/GNU GPL].
