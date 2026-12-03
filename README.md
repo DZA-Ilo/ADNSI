@@ -11,7 +11,7 @@ Un logiciel pour apprendre les bases de la cybersécurité
 ## 👥 L'Équipe
 
 - **Planton Gabin** (@DZA-Ilo) : Le boss 😎
-- **Quentin Marion** (@Topitipote) : Chef universel
+- **Quentin Marion** (@Topitipote) :Le goat ultime
 - **Khedidji Sana** (@snaaa123) : Responsable [ex: Gestion des données & Documentation]
 - **Vuckic Irvin** (@2-POTATO-2) : Responsable [ex: Interface Graphique & Assets]
 
