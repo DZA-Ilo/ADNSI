@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Carte du jeu</title>
+    </head>
+    <body>
+        <h1>Carte du jeu</h1>
+        {generer_grille_html()}
+        <p>Position : ({joueur_x}, {joueur_y})</p>
+        <p>Déplacements : <strong>Z / Q / S / D</strong> ou <strong>Flèches</strong></p>
+
+        <script>
+            document.addEventListener("keydown", function(event) {
+                const key = event.key.toLowerCase();
+                let direction = null;
+
+                if (key === "z" || event.key === "ArrowUp") {
+                    direction = "z";
+                } else if (key === "s" || event.key === "ArrowDown") {
+                    direction = "s";
+                } else if (key === "q" || event.key === "ArrowLeft") {
+                    direction = "q";
+                } else if (key === "d" || event.key === "ArrowRight") {
+                    direction = "d";
+                }
+
+                if (direction !== null) {
+                    event.preventDefault();
+                    window.location.href = "/deplacer/" + direction;
+                }
+            });
+        </script>
+    </body>
+</html>
