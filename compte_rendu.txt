@@ -1,2 +1,5 @@
 création du projet et du README selon le modèle donné
 création du compte rendu par Gabin
+But du jeu : S'échapper d'un laboratoire.
+On passe de salle en salle et on doit résoudre des CTFs pour accéder aux salles.
+Quand on en résout, on obtient les parties du grand CTF qui bloque la porte de sortie
