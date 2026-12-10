@@ -1,1 +1,2 @@
+création du projet et du README selon le modèle donné
 création du compte rendu par Gabin
